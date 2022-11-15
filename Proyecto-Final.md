@@ -14,5 +14,6 @@
 * Los datos de registro del cliente deben estar validados; por ejemplo: si un campo es numerico solo numeros debe aceptar
 * Los rangos de costo por consumo es: de 1 a 100Kw el costo por KW es de 150, de 101 a 300 es de 170 de 300 en adelante 190. Pero si el cliente tiene mas de 50 años su consumo tiene un 10% de descuento.
 
-<img width="563" alt="Screenshot 2022-11-15 at 7 26 47" src="https://user-images.githubusercontent.com/33527501/201944073-18a2efbc-67d0-4e2f-ad1f-5010544c002e.png">
+<img width="535" alt="Screenshot 2022-11-15 at 8 00 17" src="https://user-images.githubusercontent.com/33527501/201952147-fc0a3dc8-ea0a-4343-8cf8-bc9141a5462f.png">
+
 

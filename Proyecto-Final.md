@@ -1,0 +1,18 @@
+# Descripcion del proyecto
+## Este proyecto es una simulacion sobre el consumo energetico de una vivienda. El objetivo es crear un API en NestJS levantada en un contenedor de docker.
+
+## Puntos a evaluar
+* Se debe registrar un cliente con los datos definidos en la estructura de la base de datos
+* Se debe registrar el consumo energetico por cliente por periodo. Ej: Cliente "A" consumio: "155 Kw" en el periodo: "Fecha"
+* Se debe calcular el total a pagar basado en el consumo; se debe tomar en cuenta lo siguiente: dependiendo la edad sera el costo del consumo.
+* Se debe obtener un reporte general de todos los consumos.
+* Se debe obtener un reporte el cual indique que usuario consumio mas Kw y quien consumio menos Kw.
+* Se debe obtener un reporte de los clientes que ya pagaron y los que aun deben.
+* Se debe obtener un reporte de detalles de consumo por cliente.
+
+**Puntos importantes**
+* Los datos de registro del cliente deben estar validados; por ejemplo: si un campo es numerico solo numeros debe aceptar
+* Los rangos de costo por consumo es: de 1 a 100Kw el costo por KW es de 150, de 101 a 300 es de 170 de 300 en adelante 190. Pero si el cliente tiene mas de 50 años su consumo tiene un 10% de descuento.
+
+<img width="563" alt="Screenshot 2022-11-15 at 7 26 47" src="https://user-images.githubusercontent.com/33527501/201944073-18a2efbc-67d0-4e2f-ad1f-5010544c002e.png">
+
